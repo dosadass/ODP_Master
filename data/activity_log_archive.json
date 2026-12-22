@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "years": {
+    "2024": [
+      {
+        "label": "Januari – Maret",
+        "url": ""
+      },
+      {
+        "label": "April – Juni",
+        "url": ""
+      },
+      {
+        "label": "Juli – September",
+        "url": ""
+      },
+      {
+        "label": "Oktober – Desember",
+        "url": ""
+      }
+    ],
+    "2025": [
+      {
+        "label": "Januari – Maret",
+        "url": ""
+      },
+      {
+        "label": "April – Juni",
+        "url": ""
+      },
+      {
+        "label": "Juli – September",
+        "url": ""
+      },
+      {
+        "label": "Oktober – Desember",
+        "url": ""
+      }
+    ],
+    "2026": [
+      {
+        "label": "Januari – Maret",
+        "url": ""
+      },
+      {
+        "label": "April – Juni",
+        "url": ""
+      },
+      {
+        "label": "Juli – September",
+        "url": ""
+      },
+      {
+        "label": "Oktober – Desember",
+        "url": ""
+      }
+    ]
+  }
+}
