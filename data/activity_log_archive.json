@@ -54,6 +54,24 @@
         "label": "Oktober – Desember",
         "url": "https://docs.google.com/spreadsheets/d/19jwNAB0WC3r26albI8dHwKYSbLyXYJ7mBjZigF6zSUs/edit?usp=sharing"
       }
+    ],
+    "2027": [
+      {
+        "label": "Januari – Maret",
+        "url": ""
+      },
+      {
+        "label": "April – Juni",
+        "url": ""
+      },
+      {
+        "label": "Juli – September",
+        "url": ""
+      },
+      {
+        "label": "Oktober – Desember",
+        "url": ""
+      }
     ]
   }
 }
